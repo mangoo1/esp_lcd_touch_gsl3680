@@ -1,6 +1,8 @@
 version: "1.0.0"
 description: Silead GSL3680 capacitive touch controller driver for esp_lcd_touch
 url: https://github.com/mangoo1/esp_lcd_touch_gsl3680
+repository: https://github.com/mangoo1/esp_lcd_touch_gsl3680.git
+issues: https://github.com/mangoo1/esp_lcd_touch_gsl3680/issues
 license: GPL-2.0-or-later
 tags:
   - lcd

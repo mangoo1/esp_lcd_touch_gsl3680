@@ -1,3 +1,10 @@
+/*
+ * SPDX-FileCopyrightText: 2010-2016 Silead Inc.
+ * SPDX-FileContributor: Guition (JC8012P4A1C vendor SDK)
+ *
+ * SPDX-License-Identifier: GPL-2.0-or-later
+ */
+
 #include <stdio.h>
 #include <string.h>
 #include "freertos/FreeRTOS.h"

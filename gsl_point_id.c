@@ -13,6 +13,9 @@
  * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
  * General Public License for more details.
  *
+ *
+ * SPDX-FileCopyrightText: 2010-2016 Silead Inc.
+ * SPDX-License-Identifier: GPL-2.0-or-later
  */
 // #include "bsp/lcd_gsl3680.h"
 #include "gsl_point_id.h"
